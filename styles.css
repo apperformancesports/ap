@@ -1,0 +1,121 @@
+ :root {
+  --ink: #111311;
+  --paper: #f1f0e9;
+  --muted: #a5a79f;
+  --accent: #d6ff3f;
+  --line: rgba(241,240,233,.2);
+  --dark-line: rgba(17,19,17,.18);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ink); color: var(--paper); font-family: "DM Sans", sans-serif; }
+a { color: inherit; text-decoration: none; }
+.site-header { height: 88px; padding: 0 6vw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); position: absolute; z-index: 5; width: 100%; top: 0; }
+.wordmark { display: inline-flex; align-items: center; gap: 12px; }
+.wordmark-ap { font: 700 34px/1 "Space Grotesk", sans-serif; letter-spacing: -3px; }
+.wordmark-ap span { color: var(--accent); }
+.wordmark-sub { font-size: 9px; letter-spacing: .17em; font-weight: 700; max-width: 75px; line-height: 1.35; }
+.navigation { display: flex; align-items: center; gap: 34px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; }
+.navigation a:not(.nav-cta) { color: #d0d1ca; }
+.nav-cta { background: var(--accent); color: var(--ink); padding: 14px 18px; font-weight: 700; }
+.nav-cta span, .text-link span { margin-left: 12px; }
+.menu-toggle { display: none; }
+.hero { min-height: 760px; height: 100svh; max-height: 1000px; padding: 190px 10vw 75px; position: relative; display: flex; align-items: center; overflow: hidden; background: radial-gradient(ellipse at 78% 48%, #343a2b 0%, #1c211a 30%, #111311 68%); }
+.hero-grid { position: absolute; inset: 0; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px); background-size: 9vw 9vw; mask-image: linear-gradient(90deg, transparent, black); }
+.hero-content { position: relative; z-index: 1; width: 100%; max-width: 1050px; }
+.eyebrow, .section-kicker { font-size: 10px; letter-spacing: .2em; font-weight: 700; }
+.eyebrow { display: flex; align-items: center; gap: 12px; color: #c4c7ba; }
+.eyebrow-line { display: inline-block; width: 28px; height: 1px; background: var(--accent); }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2 { font-family: "Space Grotesk", sans-serif; letter-spacing: -.065em; line-height: .88; font-weight: 600; }
+h1 { font-size: clamp(76px, 13vw, 190px); margin: 48px 0 55px; }
+h1 span, h2 em { color: var(--accent); font-style: normal; }
+.hero-bottom { display: flex; align-items: end; justify-content: space-between; max-width: 700px; }
+.hero-bottom p { max-width: 280px; color: #c0c2b9; line-height: 1.6; font-size: 14px; }
+.circle-link { border: 1px solid var(--line); width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; font-size: 20px; transition: .2s; }
+.circle-link:hover { color: var(--ink); background: var(--accent); border-color: var(--accent); }
+.hero-index { position: absolute; right: 6vw; bottom: 55px; color: var(--muted); font-size: 10px; letter-spacing: .16em; }
+.section-pad { padding: 120px 10vw; }
+.section-kicker { color: #777c70; margin-bottom: 75px; }
+.section-kicker span { color: var(--accent); margin-right: 12px; }
+.standard { background: var(--paper); color: var(--ink); }
+.standard .section-kicker, .seasons .section-kicker, .community .section-kicker { color: #777c70; }
+.standard-layout { display: grid; grid-template-columns: 1.2fr .8fr; gap: 8vw; align-items: end; }
+h2 { font-size: clamp(48px, 7.2vw, 100px); margin-bottom: 0; }
+.standard h2 em { color: #6d7f30; }
+.standard-copy { max-width: 430px; padding-bottom: 5px; }
+.lead { font-size: clamp(19px, 2vw, 26px); line-height: 1.35; font-weight: 500; }
+.standard-copy p:not(.lead), .community-copy p:not(.lead) { color: #666a60; font-size: 14px; line-height: 1.8; }
+.text-link { display: inline-block; border-bottom: 1px solid currentColor; padding: 0 0 12px; margin-top: 22px; font-size: 10px; letter-spacing: .15em; font-weight: 700; }
+.principles { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--dark-line); margin-top: 100px; }
+.principles div { padding: 20px 0; display: flex; flex-direction: column; gap: 18px; border-right: 1px solid var(--dark-line); }
+.principles div:last-child { border: 0; padding-left: 25px; }
+.principles div:nth-child(2) { padding-left: 25px; }
+.principles span { font-size: 10px; color: #7b806f; }
+.principles strong { font: 600 clamp(16px, 2vw, 25px) "Space Grotesk", sans-serif; letter-spacing: -.04em; }
+.seasons { background: #e5e5dc; color: var(--ink); }
+.seasons-heading { display: flex; align-items: end; justify-content: space-between; gap: 6vw; margin-bottom: 65px; }
+.seasons-heading h2 em { color: #788a36; }
+.seasons-heading p { max-width: 360px; margin-bottom: 5px; color: #666a60; line-height: 1.8; font-size: 14px; }
+.season-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.season-card { min-height: 330px; padding: 22px; background: #f4f4ed; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.card-top { display: flex; justify-content: space-between; font-size: 9px; letter-spacing: .13em; color: #777c70; }
+.season-mark { font: 600 100px/.9 "Space Grotesk", sans-serif; letter-spacing: -.1em; color: #e1e3d6; margin: 50px 0 28px; }
+.season-card h3 { font: 700 17px "Space Grotesk", sans-serif; letter-spacing: -.04em; margin-bottom: 10px; }
+.season-card p { color: #666a60; font-size: 12px; line-height: 1.65; max-width: 220px; margin-bottom: 0; }
+.community { background: var(--ink); }
+.community-layout { display: grid; grid-template-columns: 1.2fr .8fr; gap: 8vw; align-items: end; }
+.community h2 { font-size: clamp(52px, 7.5vw, 105px); }
+.community h2 em { color: var(--accent); }
+.community-copy { max-width: 410px; padding-bottom: 6px; }
+.community-copy .lead { color: var(--paper); }
+.community-copy p:not(.lead) { color: #a5a79f; }
+.community-banner { margin-top: 110px; min-height: 180px; border: 1px solid var(--line); display: flex; align-items: center; padding: 35px 5vw; gap: 28px; }
+.community-banner > span:first-child { font: 700 clamp(60px, 9vw, 115px)/1 "Space Grotesk", sans-serif; letter-spacing: -.1em; }
+.banner-divider { height: 75px; width: 1px; background: var(--line); }
+.community-banner > span:nth-child(3) { font-size: 11px; letter-spacing: .17em; line-height: 1.7; font-weight: 700; }
+.banner-note { margin-left: auto; font-size: 9px; color: var(--muted); letter-spacing: .16em; }
+.site-footer { min-height: 115px; padding: 30px 6vw; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+.site-footer p, .site-footer > a:not(.wordmark) { font-size: 9px; letter-spacing: .13em; color: #a5a79f; margin: 0; }
+.site-footer small { color: #777c70; font-size: 9px; }
+@media (max-width: 850px) {
+  .site-header { height: 75px; }
+  .navigation { gap: 18px; }
+  .navigation a { font-size: 9px; }
+  .section-pad { padding: 90px 7vw; }
+  .hero { padding-left: 7vw; padding-right: 7vw; min-height: 680px; }
+  .season-grid { grid-template-columns: repeat(2, 1fr); }
+  .season-card { min-height: 290px; }
+}
+@media (max-width: 600px) {
+  .site-header { padding: 0 6vw; }
+  .menu-toggle { display: flex; flex-direction: column; gap: 6px; background: none; border: 0; padding: 10px; }
+  .menu-toggle span { width: 24px; height: 1px; background: var(--paper); }
+  .navigation { display: none; position: absolute; top: 74px; left: 0; right: 0; background: var(--ink); padding: 25px 6vw 30px; flex-direction: column; align-items: stretch; gap: 22px; border-bottom: 1px solid var(--line); }
+  .navigation.open { display: flex; }
+  .navigation a { font-size: 11px; }
+  .hero { min-height: 720px; height: 92svh; padding: 150px 7vw 75px; }
+  h1 { font-size: clamp(66px, 17vw, 105px); margin: 45px 0; }
+  .hero-bottom p { max-width: 230px; font-size: 12px; }
+  .section-pad { padding: 78px 7vw; }
+  .section-kicker { margin-bottom: 48px; }
+  .standard-layout, .community-layout { grid-template-columns: 1fr; gap: 42px; }
+  h2 { font-size: clamp(48px, 14vw, 76px); }
+  .standard-copy, .community-copy { max-width: 100%; }
+  .principles { margin-top: 65px; }
+  .principles div:nth-child(2), .principles div:last-child { padding-left: 12px; }
+  .principles strong { font-size: 15px; }
+  .seasons-heading { display: block; }
+  .seasons-heading p { margin-top: 35px; }
+  .season-grid { gap: 8px; }
+  .season-card { padding: 15px; min-height: 270px; }
+  .season-mark { font-size: 75px; margin: 45px 0 24px; }
+  .season-card h3 { font-size: 14px; }
+  .season-card p { font-size: 11px; }
+  .community-banner { margin-top: 70px; padding: 25px 20px; gap: 15px; min-height: 130px; }
+  .community-banner > span:first-child { font-size: 65px; }
+  .banner-divider { height: 55px; }
+  .community-banner > span:nth-child(3) { font-size: 8px; }
+  .banner-note { display: none; }
+  .site-footer { align-items: flex-start; flex-direction: column; padding: 35px 7vw; }
+}
